@@ -19,6 +19,8 @@
 2026-11-27 | When laughter became a disaster #history #mystery | Tanganyika laughter epidemic, Kashasha 1962 (vidIQ outlier pick)
 2026-11-28 | He raised a seal in his bathtub and it started talking #crazy #storytime #animals | Hoover the talking seal, Maine 1971 / New England Aquarium Boston (vidIQ outlier pick)
 2026-11-28 | Why this girl was mailed like a package #history #curious #truestory | May Pierstorff mailed by parcel post, Grangeville-Lewiston, Idaho 1914 (vidIQ outlier pick)
+2026-11-29 | What happened to the King’s kidnapped giants? #history #mystery #shorts | Potsdam Giants (Lange Kerls), King Frederick William I of Prussia, 1713-1740 (vidIQ outlier pick)
+2026-11-29 | This baboon never made a single mistake #animals #history #interesting | Jack the baboon signalman, James Wide, Uitenhage, South Africa 1881-1890 (vidIQ outlier pick)
 
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
