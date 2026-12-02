@@ -25,6 +25,8 @@
 2026-11-30 | THE DOG Who Hired Himself To The Post Office 📮 #shorts #interesting | Owney the postal dog, Albany post office 1888, world trip 1895 (vidIQ outlier pick)
 2026-12-01 | They thought she was insane, but she was just acting #shorts | Nellie Bly, Ten Days in a Mad-House, Blackwell's Island asylum, New York 1887 (vidIQ outlier pick)
 2026-12-01 | The man who stopped a car with a parachute #shorts | Gleb Kotelnikov, actor who invented the knapsack parachute RK-1 (1911) and the drag chute car test, 1912 (vidIQ outlier pick)
+2026-12-02 | What happened to Einstein’s brain after he died #history #shorts | Einstein's brain: pathologist Thomas Harvey kept it (Princeton 1955), found by reporter Steven Levy in a cider box under a beer cooler, Wichita 1978 (vidIQ outlier pick)
+2026-12-02 | The soldier who didn't surrender until 1974 #history #ww2 #shorts | Hiroo Onoda on Lubang 1944-1974, found by Norio Suzuki, relieved by his old commander Major Taniguchi (bookseller) (vidIQ outlier pick + backlog #6)
 
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
@@ -35,5 +37,4 @@
 3. Napoleon's rabbit hunt 1807: tame rabbits charged the Emperor instead of fleeing.
 4. The War of the Bucket 1325: Modena and Bologna fought a battle over a stolen oak bucket; Modena still keeps it.
 5. The London Beer Flood 1814: a giant vat burst and a wave of beer swept through St Giles.
-6. Hiroo Onoda: kept fighting World War II in the jungle until 1974 because nobody told him it was over.
 7. Lord Timothy Dexter: sold warming pans to the tropical West Indies and still made a fortune.
