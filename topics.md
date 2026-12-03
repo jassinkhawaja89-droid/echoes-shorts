@@ -27,6 +27,8 @@
 2026-12-01 | The man who stopped a car with a parachute #shorts | Gleb Kotelnikov, actor who invented the knapsack parachute RK-1 (1911) and the drag chute car test, 1912 (vidIQ outlier pick)
 2026-12-02 | What happened to Einstein’s brain after he died #history #shorts | Einstein's brain: pathologist Thomas Harvey kept it (Princeton 1955), found by reporter Steven Levy in a cider box under a beer cooler, Wichita 1978 (vidIQ outlier pick)
 2026-12-02 | The soldier who didn't surrender until 1974 #history #ww2 #shorts | Hiroo Onoda on Lubang 1944-1974, found by Norio Suzuki, relieved by his old commander Major Taniguchi (bookseller) (vidIQ outlier pick + backlog #6)
+2026-12-03 | Why this ghost ship drifted for decades #shipwreck #history #unsolved | SS Baychimo, Hudson's Bay Co. steamer abandoned in pack ice off Alaska 1931, sighted drifting until 1969 (vidIQ outlier pick)
+2026-12-03 | Napoleon's unexpected defeat #history #shorts #napoleon | Napoleon's rabbit hunt 1807: Berthier's tame farm rabbits charged the Emperor, who fled to his carriage (backlog #3)
 
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
@@ -34,7 +36,6 @@
 - Alves Reis / Portuguese banknote crisis, 1925 (Vx-w8N7Vx4c)
 
 ## Backlog (new ideas, use top to bottom, move to "used" when done)
-3. Napoleon's rabbit hunt 1807: tame rabbits charged the Emperor instead of fleeing.
 4. The War of the Bucket 1325: Modena and Bologna fought a battle over a stolen oak bucket; Modena still keeps it.
 5. The London Beer Flood 1814: a giant vat burst and a wave of beer swept through St Giles.
 7. Lord Timothy Dexter: sold warming pans to the tropical West Indies and still made a fortune.
