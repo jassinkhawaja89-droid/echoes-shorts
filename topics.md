@@ -29,6 +29,8 @@
 2026-12-02 | The soldier who didn't surrender until 1974 #history #ww2 #shorts | Hiroo Onoda on Lubang 1944-1974, found by Norio Suzuki, relieved by his old commander Major Taniguchi (bookseller) (vidIQ outlier pick + backlog #6)
 2026-12-03 | Why this ghost ship drifted for decades #shipwreck #history #unsolved | SS Baychimo, Hudson's Bay Co. steamer abandoned in pack ice off Alaska 1931, sighted drifting until 1969 (vidIQ outlier pick)
 2026-12-03 | Napoleon's unexpected defeat #history #shorts #napoleon | Napoleon's rabbit hunt 1807: Berthier's tame farm rabbits charged the Emperor, who fled to his carriage (backlog #3)
+2026-12-04 | Why soldiers broke the rules in 1914 #historyshorts #christmas #facts | Christmas Truce 1914, Western Front: candle trees, Silent Night, no man's land handshakes and football; forbidden 1915 (vidIQ outlier pick)
+2026-12-04 | He didn't need a bulldozer, just a hammer #history #shorts | Dashrath Manjhi, Gehlaur (Bihar) 1960-1982: 22 years carving a path through a ridge, 55 km -> 15 km (vidIQ outlier pick)
 
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
