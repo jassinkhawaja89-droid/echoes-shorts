@@ -31,6 +31,8 @@
 2026-12-03 | Napoleon's unexpected defeat #history #shorts #napoleon | Napoleon's rabbit hunt 1807: Berthier's tame farm rabbits charged the Emperor, who fled to his carriage (backlog #3)
 2026-12-04 | Why soldiers broke the rules in 1914 #historyshorts #christmas #facts | Christmas Truce 1914, Western Front: candle trees, Silent Night, no man's land handshakes and football; forbidden 1915 (vidIQ outlier pick)
 2026-12-04 | He didn't need a bulldozer, just a hammer #history #shorts | Dashrath Manjhi, Gehlaur (Bihar) 1960-1982: 22 years carving a path through a ridge, 55 km -> 15 km (vidIQ outlier pick)
+2026-12-05 | B.F. Skinner's secret pigeon missile project #historyfacts #ww2 #bizarre | Project Pigeon: B.F. Skinner's pigeon-guided missile, $25,000 NDRC grant 1943, cancelled Oct 1944 (vidIQ outlier pick)
+2026-12-05 | Why these pilots flew straight into the danger zone #history #ww2 #hero | Operation Manna 1945: RAF Lancaster food drops on the starving Netherlands, 'Many thanks' spelled in flowers (vidIQ outlier pick)
 
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
