@@ -34,12 +34,14 @@
 2026-12-05 | B.F. Skinner's secret pigeon missile project #historyfacts #ww2 #bizarre | Project Pigeon: B.F. Skinner's pigeon-guided missile, $25,000 NDRC grant 1943, cancelled Oct 1944 (vidIQ outlier pick)
 2026-12-05 | Why these pilots flew straight into the danger zone #history #ww2 #hero | Operation Manna 1945: RAF Lancaster food drops on the starving Netherlands, 'Many thanks' spelled in flowers (vidIQ outlier pick)
 
+2026-12-06 | KOREAN WIGS: Why Women Went Broke for This Hairstyle 💸 #shorts | Joseon gache wigs: families in debt, King Yeongjo's ban, Jeongjo's 1788 printed rules, money moved to binyeo hairpins (vidIQ outlier pick)
+2026-12-06 | BUCKET WAR: The True Story of Italy's Strangest Trophy 🪣 #shorts | War of the Bucket: Modena beat Bologna at Zappolino 1325, took a well bucket as trophy; Tassoni's poem claimed it caused the war (backlog #4)
+
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
 - Victor Lustig sells the Eiffel Tower, 1925 (2B3Umh9ryo0)
 - Alves Reis / Portuguese banknote crisis, 1925 (Vx-w8N7Vx4c)
 
 ## Backlog (new ideas, use top to bottom, move to "used" when done)
-4. The War of the Bucket 1325: Modena and Bologna fought a battle over a stolen oak bucket; Modena still keeps it.
 5. The London Beer Flood 1814: a giant vat burst and a wave of beer swept through St Giles.
 7. Lord Timothy Dexter: sold warming pans to the tropical West Indies and still made a fortune.
