@@ -36,6 +36,8 @@
 
 2026-12-06 | KOREAN WIGS: Why Women Went Broke for This Hairstyle 💸 #shorts | Joseon gache wigs: families in debt, King Yeongjo's ban, Jeongjo's 1788 printed rules, money moved to binyeo hairpins (vidIQ outlier pick)
 2026-12-06 | BUCKET WAR: The True Story of Italy's Strangest Trophy 🪣 #shorts | War of the Bucket: Modena beat Bologna at Zappolino 1325, took a well bucket as trophy; Tassoni's poem claimed it caused the war (backlog #4)
+2026-12-07 | The man who never stopped growing #history #shorts | Robert Wadlow, tallest man ever: Alton, Illinois 1918, tallest Boy Scout at 13, 8 ft 11.1 in, still growing at 22 (vidIQ outlier pick)
+2026-12-07 | What happened to the blue people of Kentucky? #history #mystery #shorts | Blue Fugates of Troublesome Creek, Kentucky: methemoglobinemia since c.1820, Dr. Madison Cawein + nurse Ruth Pendergrass 1960s, cured with methylene blue (vidIQ outlier pick)
 
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
