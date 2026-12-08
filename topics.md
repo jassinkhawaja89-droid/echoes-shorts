@@ -38,6 +38,8 @@
 2026-12-06 | BUCKET WAR: The True Story of Italy's Strangest Trophy 🪣 #shorts | War of the Bucket: Modena beat Bologna at Zappolino 1325, took a well bucket as trophy; Tassoni's poem claimed it caused the war (backlog #4)
 2026-12-07 | The man who never stopped growing #history #shorts | Robert Wadlow, tallest man ever: Alton, Illinois 1918, tallest Boy Scout at 13, 8 ft 11.1 in, still growing at 22 (vidIQ outlier pick)
 2026-12-07 | What happened to the blue people of Kentucky? #history #mystery #shorts | Blue Fugates of Troublesome Creek, Kentucky: methemoglobinemia since c.1820, Dr. Madison Cawein + nurse Ruth Pendergrass 1960s, cured with methylene blue (vidIQ outlier pick)
+2026-12-08 | How to Escape the Arctic Without a Runway ⚠️ #shorts | Project Coldfeet 1962: Smith + LeSchack parachuted from a CIA B-17 onto abandoned Soviet ice station NP-8, picked up by Fulton Skyhook (balloon line snagged by the nose yoke) (vidIQ outlier pick)
+2026-12-08 | The Woman Who Fooled the World for 60 Years 👑 #shorts | Anna Anderson claimed to be Anastasia: Berlin hospital 1920, German courts 1938-1970, died Charlottesville 1984, 1994 DNA = Franziska Schanzkowska, Polish factory worker (vidIQ outlier pick)
 
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
