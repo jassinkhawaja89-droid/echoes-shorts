@@ -40,6 +40,8 @@
 2026-12-07 | What happened to the blue people of Kentucky? #history #mystery #shorts | Blue Fugates of Troublesome Creek, Kentucky: methemoglobinemia since c.1820, Dr. Madison Cawein + nurse Ruth Pendergrass 1960s, cured with methylene blue (vidIQ outlier pick)
 2026-12-08 | How to Escape the Arctic Without a Runway ⚠️ #shorts | Project Coldfeet 1962: Smith + LeSchack parachuted from a CIA B-17 onto abandoned Soviet ice station NP-8, picked up by Fulton Skyhook (balloon line snagged by the nose yoke) (vidIQ outlier pick)
 2026-12-08 | The Woman Who Fooled the World for 60 Years 👑 #shorts | Anna Anderson claimed to be Anastasia: Berlin hospital 1920, German courts 1938-1970, died Charlottesville 1984, 1994 DNA = Franziska Schanzkowska, Polish factory worker (vidIQ outlier pick)
+2026-12-09 | This doctor fooled the British Army for 50 years #history #interesting #army | Dr James Barry (born Margaret Ann Bulkley, Cork): Edinburgh MD 1812, army surgeon from 1813, Cape Town caesarean 1826, Inspector General of military hospitals 1857, secret found after death in London 1865 (vidIQ outlier pick)
+2026-12-09 | The genius trick Captain Cook used to save his crew #history #shorts #psychology | Captain Cook's sauerkraut trick on HMS Endeavour 1768-69: crew refused it, Cook served it at the officers' table only, within a week the crew demanded it ("finest stuff in the world") (vidIQ outlier pick)
 
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
