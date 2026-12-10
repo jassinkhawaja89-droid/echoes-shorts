@@ -42,6 +42,8 @@
 2026-12-08 | The Woman Who Fooled the World for 60 Years 👑 #shorts | Anna Anderson claimed to be Anastasia: Berlin hospital 1920, German courts 1938-1970, died Charlottesville 1984, 1994 DNA = Franziska Schanzkowska, Polish factory worker (vidIQ outlier pick)
 2026-12-09 | This doctor fooled the British Army for 50 years #history #interesting #army | Dr James Barry (born Margaret Ann Bulkley, Cork): Edinburgh MD 1812, army surgeon from 1813, Cape Town caesarean 1826, Inspector General of military hospitals 1857, secret found after death in London 1865 (vidIQ outlier pick)
 2026-12-09 | The genius trick Captain Cook used to save his crew #history #shorts #psychology | Captain Cook's sauerkraut trick on HMS Endeavour 1768-69: crew refused it, Cook served it at the officers' table only, within a week the crew demanded it ("finest stuff in the world") (vidIQ outlier pick)
+2026-12-10 | Everything you know about Napoleon is a lie #history #myth #napoleon | Napoleon's height myth: 5 pieds 2 pouces (French inches 2.71 cm) = about 5 ft 6 in English, average for his time; James Gillray's 'Little Boney' caricatures from 1803 (vidIQ outlier pick)
+2026-12-10 | Why you never attack a cat lover #history #cats #interesting | Battle of Pelusium 525 BC: Cambyses II vs Psamtik III, legend (Polyaenus) of Persians marching with cats/sacred animals in front so Egyptian archers would not shoot (vidIQ outlier pick)
 
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
