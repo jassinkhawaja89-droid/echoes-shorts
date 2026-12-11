@@ -44,6 +44,8 @@
 2026-12-09 | The genius trick Captain Cook used to save his crew #history #shorts #psychology | Captain Cook's sauerkraut trick on HMS Endeavour 1768-69: crew refused it, Cook served it at the officers' table only, within a week the crew demanded it ("finest stuff in the world") (vidIQ outlier pick)
 2026-12-10 | Everything you know about Napoleon is a lie #history #myth #napoleon | Napoleon's height myth: 5 pieds 2 pouces (French inches 2.71 cm) = about 5 ft 6 in English, average for his time; James Gillray's 'Little Boney' caricatures from 1803 (vidIQ outlier pick)
 2026-12-10 | Why you never attack a cat lover #history #cats #interesting | Battle of Pelusium 525 BC: Cambyses II vs Psamtik III, legend (Polyaenus) of Persians marching with cats/sacred animals in front so Egyptian archers would not shoot (vidIQ outlier pick)
+2026-12-11 | What he hid on his slave's scalp #mystery #history #shocking | Histiaeus' tattooed message (Herodotus V.35): held at Susa by Darius, shaved his slave's head, tattooed 'revolt', waited for the hair to grow back; Aristagoras in Miletus shaved and read it, Ionian Revolt 499-493 BC (vidIQ outlier pick)
+2026-12-11 | Why the most charming woman in France hid her teeth #history #shorts | Empress Josephine's blackened teeth from chewing sugar cane in Martinique, close-lipped smile; no heir, divorce Dec 1809 (vidIQ outlier pick)
 
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
