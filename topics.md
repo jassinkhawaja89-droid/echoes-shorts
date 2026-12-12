@@ -47,6 +47,9 @@
 2026-12-11 | What he hid on his slave's scalp #mystery #history #shocking | Histiaeus' tattooed message (Herodotus V.35): held at Susa by Darius, shaved his slave's head, tattooed 'revolt', waited for the hair to grow back; Aristagoras in Miletus shaved and read it, Ionian Revolt 499-493 BC (vidIQ outlier pick)
 2026-12-11 | Why the most charming woman in France hid her teeth #history #shorts | Empress Josephine's blackened teeth from chewing sugar cane in Martinique, close-lipped smile; no heir, divorce Dec 1809 (vidIQ outlier pick)
 
+2026-12-12 | How did she survive the Titanic AND its sister ships? #history #shorts | Violet Jessop: stewardess on RMS Olympic (HMS Hawke collision 1911), Titanic lifeboat 16 with a stranger's baby (1912), VAD nurse on HMHS Britannic sunk by a mine (1916), grabbed her toothbrush before jumping (vidIQ outlier pick)
+2026-12-12 | NOBEL PRIZES: Why He Dissolved Them in Acid 🧪 #shorts | Nobel medals of Max von Laue and James Franck dissolved in aqua regia by George de Hevesy at Bohr's institute, Copenhagen April 1940; flask on a shelf through the war, gold recovered and medals recast 1952 (vidIQ outlier pick)
+
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
 - Victor Lustig sells the Eiffel Tower, 1925 (2B3Umh9ryo0)
