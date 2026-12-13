@@ -50,6 +50,9 @@
 2026-12-12 | How did she survive the Titanic AND its sister ships? #history #shorts | Violet Jessop: stewardess on RMS Olympic (HMS Hawke collision 1911), Titanic lifeboat 16 with a stranger's baby (1912), VAD nurse on HMHS Britannic sunk by a mine (1916), grabbed her toothbrush before jumping (vidIQ outlier pick)
 2026-12-12 | NOBEL PRIZES: Why He Dissolved Them in Acid 🧪 #shorts | Nobel medals of Max von Laue and James Franck dissolved in aqua regia by George de Hevesy at Bohr's institute, Copenhagen April 1940; flask on a shelf through the war, gold recovered and medals recast 1952 (vidIQ outlier pick)
 
+2026-12-13 | Why the moon throbbed like a wounded snake #history #space #creepy | Canterbury monks 18 June 1178 (Gervase of Canterbury): crescent's upper horn split, flaming torch, moon throbbed and turned black; Hartung's Giordano Bruno crater idea, crater is 1-10 million years old, probably a meteor in line with the moon (vidIQ outlier pick)
+2026-12-13 | What happens when you hiccup for 68 years? #medicalmystery #shorts | Charles Osborne, Nebraska farmer: hiccups from 1922 after lifting a ~350 lb hog and falling, 20-40 per minute, shotgun scare, eight children, ~430 million hiccups, stopped Feb 1990, died May 1991 (vidIQ outlier pick)
+
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
 - Victor Lustig sells the Eiffel Tower, 1925 (2B3Umh9ryo0)
