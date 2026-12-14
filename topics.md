@@ -53,6 +53,9 @@
 2026-12-13 | Why the moon throbbed like a wounded snake #history #space #creepy | Canterbury monks 18 June 1178 (Gervase of Canterbury): crescent's upper horn split, flaming torch, moon throbbed and turned black; Hartung's Giordano Bruno crater idea, crater is 1-10 million years old, probably a meteor in line with the moon (vidIQ outlier pick)
 2026-12-13 | What happens when you hiccup for 68 years? #medicalmystery #shorts | Charles Osborne, Nebraska farmer: hiccups from 1922 after lifting a ~350 lb hog and falling, 20-40 per minute, shotgun scare, eight children, ~430 million hiccups, stopped Feb 1990, died May 1991 (vidIQ outlier pick)
 
+2026-12-14 | Why this tank was painted brown to hide the leaks #history #truecrime #boston | Great Molasses Flood, Boston North End, 15 Jan 1919: Purity Distilling tank (2.3M gallons) leaked, painted brown, burst; wave crushed buildings and the elevated railway girders, 21 dead; locals said the streets smelled sweet on warm days for decades (vidIQ outlier pick)
+2026-12-14 | Was this the weirdest law in history? #history #ancientgreece #shorts | Spartan ephors' yearly proclamation 'shave your moustache and obey the laws' (Plutarch, Cleomenes 9, citing Aristotle): trains young men to obey in the smallest things (vidIQ outlier pick)
+
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
 - Victor Lustig sells the Eiffel Tower, 1925 (2B3Umh9ryo0)
