@@ -56,6 +56,9 @@
 2026-12-14 | Why this tank was painted brown to hide the leaks #history #truecrime #boston | Great Molasses Flood, Boston North End, 15 Jan 1919: Purity Distilling tank (2.3M gallons) leaked, painted brown, burst; wave crushed buildings and the elevated railway girders, 21 dead; locals said the streets smelled sweet on warm days for decades (vidIQ outlier pick)
 2026-12-14 | Was this the weirdest law in history? #history #ancientgreece #shorts | Spartan ephors' yearly proclamation 'shave your moustache and obey the laws' (Plutarch, Cleomenes 9, citing Aristotle): trains young men to obey in the smallest things (vidIQ outlier pick)
 
+2026-12-15 | STOMACH HOLE: He Had a Window in His Belly for 58 Years 🩺 #shorts | William Beaumont + Alexis St. Martin: voyageur accidentally shot on Mackinac Island 6 June 1822, permanent gastric fistula, hired as servant, food on a string (238 experiments 1825-33), book 1833; Beaumont died 1853, St. Martin 1880 (vidIQ outlier pick)
+2026-12-15 | The dinner Rome didn't eat #history #interesting #facts | Capitoline geese c. 390 BC (Livy 5.47): starving defenders spared Juno's sacred geese, Gauls climbed at night, dogs slept, geese woke Marcus Manlius who shoved the first Gaul off (vidIQ outlier pick)
+
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
 - Victor Lustig sells the Eiffel Tower, 1925 (2B3Umh9ryo0)
