@@ -59,6 +59,9 @@
 2026-12-15 | STOMACH HOLE: He Had a Window in His Belly for 58 Years 🩺 #shorts | William Beaumont + Alexis St. Martin: voyageur accidentally shot on Mackinac Island 6 June 1822, permanent gastric fistula, hired as servant, food on a string (238 experiments 1825-33), book 1833; Beaumont died 1853, St. Martin 1880 (vidIQ outlier pick)
 2026-12-15 | The dinner Rome didn't eat #history #interesting #facts | Capitoline geese c. 390 BC (Livy 5.47): starving defenders spared Juno's sacred geese, Gauls climbed at night, dogs slept, geese woke Marcus Manlius who shoved the first Gaul off (vidIQ outlier pick)
 
+2026-12-16 | The broken cup that changed everything #history #shorts #facts | Vedius Pollio's servant broke a crystal cup, ordered thrown to the eels (lampreys/morays); Augustus had all the crystal cups smashed and the fishpond filled in, servant freed (Seneca De Ira 3.40, Dio 54.23), before 15 BC (vidIQ outlier pick)
+2026-12-16 | Why the whole world called him crazy #historyfacts #success | Frederic Tudor, Boston 'Ice King': 1806 brig Favorite to Martinique, ice melted, Boston Gazette 'slippery speculation', debtors' prison 1812-13, 1833 Tuscany to Calcutta (180 tons, 100 tons arrived) (vidIQ outlier pick)
+
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
 - Victor Lustig sells the Eiffel Tower, 1925 (2B3Umh9ryo0)
