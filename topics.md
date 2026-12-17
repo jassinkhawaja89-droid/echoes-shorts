@@ -62,6 +62,9 @@
 2026-12-16 | The broken cup that changed everything #history #shorts #facts | Vedius Pollio's servant broke a crystal cup, ordered thrown to the eels (lampreys/morays); Augustus had all the crystal cups smashed and the fishpond filled in, servant freed (Seneca De Ira 3.40, Dio 54.23), before 15 BC (vidIQ outlier pick)
 2026-12-16 | Why the whole world called him crazy #historyfacts #success | Frederic Tudor, Boston 'Ice King': 1806 brig Favorite to Martinique, ice melted, Boston Gazette 'slippery speculation', debtors' prison 1812-13, 1833 Tuscany to Calcutta (180 tons, 100 tons arrived) (vidIQ outlier pick)
 
+2026-12-17 | He prepped his weapon hours before the attack #nature #shorts | Santino the chimpanzee, Furuvik Zoo (Sweden): calmly stockpiled stones from his moat and concrete chunks before opening, threw them at visitors in the afternoon; Osvath, Current Biology 2009 'planning' (vidIQ outlier pick)
+2026-12-17 | SUDAN PYRAMIDS: Why It Has More Than Egypt 🏜️ #shorts | Sudan 200+ pyramids vs Egypt ~120, Kingdom of Kush (25th Dynasty pharaohs), steep Meroe pyramids, Giuseppe Ferlini smashed 40+ tops hunting gold in the 1830s (vidIQ outlier pick)
+
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
 - Victor Lustig sells the Eiffel Tower, 1925 (2B3Umh9ryo0)
