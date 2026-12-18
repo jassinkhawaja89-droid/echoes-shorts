@@ -65,6 +65,9 @@
 2026-12-17 | He prepped his weapon hours before the attack #nature #shorts | Santino the chimpanzee, Furuvik Zoo (Sweden): calmly stockpiled stones from his moat and concrete chunks before opening, threw them at visitors in the afternoon; Osvath, Current Biology 2009 'planning' (vidIQ outlier pick)
 2026-12-17 | SUDAN PYRAMIDS: Why It Has More Than Egypt 🏜️ #shorts | Sudan 200+ pyramids vs Egypt ~120, Kingdom of Kush (25th Dynasty pharaohs), steep Meroe pyramids, Giuseppe Ferlini smashed 40+ tops hunting gold in the 1830s (vidIQ outlier pick)
 
+2026-12-18 | The first person ever hit by a meteorite #shorts #facts #space | Ann Hodges, Sylacauga (Oak Grove), Alabama, 30 Nov 1954: 8.5 lb meteorite through the roof, bounced off a console radio, hit her hip while napping; Air Force took it, landlady Birdie Guy sued, donated to Alabama Museum of Natural History 1956; farmer Julius McKinney found a second piece next day, sold it and bought a car (vidIQ outlier pick)
+2026-12-18 | TURKEY BOOTS: Why They Walked to London for Christmas 🦃 #shorts | Norfolk turkey and goose drives to London for Christmas: flocks up to 1,000, ~3 miles a day, feet coated in hot tar and sand, some turkeys in tiny leather boots, ~3-month journey, roosted in trees, arrived Smithfield early December; ended with railways late 1800s (vidIQ outlier pick)
+
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
 - Victor Lustig sells the Eiffel Tower, 1925 (2B3Umh9ryo0)
