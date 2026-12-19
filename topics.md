@@ -68,6 +68,9 @@
 2026-12-18 | The first person ever hit by a meteorite #shorts #facts #space | Ann Hodges, Sylacauga (Oak Grove), Alabama, 30 Nov 1954: 8.5 lb meteorite through the roof, bounced off a console radio, hit her hip while napping; Air Force took it, landlady Birdie Guy sued, donated to Alabama Museum of Natural History 1956; farmer Julius McKinney found a second piece next day, sold it and bought a car (vidIQ outlier pick)
 2026-12-18 | TURKEY BOOTS: Why They Walked to London for Christmas 🦃 #shorts | Norfolk turkey and goose drives to London for Christmas: flocks up to 1,000, ~3 miles a day, feet coated in hot tar and sand, some turkeys in tiny leather boots, ~3-month journey, roosted in trees, arrived Smithfield early December; ended with railways late 1800s (vidIQ outlier pick)
 
+2026-12-19 | The only time Americans shot down a plane with a pistol #history #ww2 | Piper Cub 'Miss Me!?' (L-4H), Lt. Duane Francies + Lt. Bill Martin, April 1945 near Dannenberg: dived on a Fieseler Storch, fired M1911 .45 pistols through the open window, reloaded, Storch crashed in a cow pasture, landed beside it and captured the crew (one wounded in the foot) (vidIQ outlier pick)
+2026-12-19 | The man who owned Stonehenge #history #interesting #shorts | Cecil Chubb (saddler's son from Shrewton) bought Stonehenge, Lot 15, at the Palace Theatre Salisbury auction 21 Sept 1915 for 6,600 pounds (legend: wife sent him for dining chairs); gave it to the nation Oct 1918, made a baronet 1919, nickname 'Viscount Stonehenge' (vidIQ outlier pick)
+
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
 - Victor Lustig sells the Eiffel Tower, 1925 (2B3Umh9ryo0)
