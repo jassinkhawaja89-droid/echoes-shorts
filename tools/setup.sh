@@ -10,5 +10,5 @@ cd "$W"
 python3 -c "import kokoro_onnx, soundfile" 2>/dev/null || pip install -q --break-system-packages kokoro-onnx soundfile numpy pillow
 CHROME=$(ls -d /opt/pw-browsers/chromium-*/chrome-linux*/chrome 2>/dev/null | head -1)
 [ -n "$CHROME" ] && sed -i "s#executablePath: '[^']*'#executablePath: '$CHROME'#" render.mjs
-(cd web && setsid nohup python3 -m http.server 8790 >/dev/null 2>&1 &)
+(cd web && setsid nohup python3 -m http.server ${PORT:-8790} >/dev/null 2>&1 &)
 echo "ready: $W  (chrome: $CHROME)"

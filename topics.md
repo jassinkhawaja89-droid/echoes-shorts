@@ -71,11 +71,13 @@
 2026-12-19 | The only time Americans shot down a plane with a pistol #history #ww2 | Piper Cub 'Miss Me!?' (L-4H), Lt. Duane Francies + Lt. Bill Martin, April 1945 near Dannenberg: dived on a Fieseler Storch, fired M1911 .45 pistols through the open window, reloaded, Storch crashed in a cow pasture, landed beside it and captured the crew (one wounded in the foot) (vidIQ outlier pick)
 2026-12-19 | The man who owned Stonehenge #history #interesting #shorts | Cecil Chubb (saddler's son from Shrewton) bought Stonehenge, Lot 15, at the Palace Theatre Salisbury auction 21 Sept 1915 for 6,600 pounds (legend: wife sent him for dining chairs); gave it to the nation Oct 1918, made a baronet 1919, nickname 'Viscount Stonehenge' (vidIQ outlier pick)
 
+2026-12-20 | When a giant vat of beer destroyed a neighborhood #history #mystery #beer | London Beer Flood, 17 Oct 1814: iron hoop slipped off a porter vat (~1 million pints) at Meux's brewery, St Giles; an hour later it burst, burst the neighbouring vats, broke the brewery wall, two houses collapsed; inquest jury: act of God; Parliament waived the excise duty on the lost beer (backlog idea)
+2026-12-20 | The only train ever sunk by a submarine #warhistory #submarine #crazyfacts | USS Barb (Cdr Eugene Fluckey), night 22-23 July 1945, Karafuto/Sakhalin: eight sailors rowed ashore in two rubber boats, buried a 55-lb scuttling charge under the rail with a pressure trigger set off by the train's weight; train arrived as they rowed back, cars piled up (vidIQ outlier pick)
+
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
 - Victor Lustig sells the Eiffel Tower, 1925 (2B3Umh9ryo0)
 - Alves Reis / Portuguese banknote crisis, 1925 (Vx-w8N7Vx4c)
 
 ## Backlog (new ideas, use top to bottom, move to "used" when done)
-5. The London Beer Flood 1814: a giant vat burst and a wave of beer swept through St Giles.
 7. Lord Timothy Dexter: sold warming pans to the tropical West Indies and still made a fortune.
