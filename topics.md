@@ -74,6 +74,9 @@
 2026-12-20 | When a giant vat of beer destroyed a neighborhood #history #mystery #beer | London Beer Flood, 17 Oct 1814: iron hoop slipped off a porter vat (~1 million pints) at Meux's brewery, St Giles; an hour later it burst, burst the neighbouring vats, broke the brewery wall, two houses collapsed; inquest jury: act of God; Parliament waived the excise duty on the lost beer (backlog idea)
 2026-12-20 | The only train ever sunk by a submarine #warhistory #submarine #crazyfacts | USS Barb (Cdr Eugene Fluckey), night 22-23 July 1945, Karafuto/Sakhalin: eight sailors rowed ashore in two rubber boats, buried a 55-lb scuttling charge under the rail with a pressure trigger set off by the train's weight; train arrived as they rowed back, cars piled up (vidIQ outlier pick)
 
+2026-12-21 | Why he didn't tell anyone about the 669 children #history #mystery #story | Nicholas Winton: London stockbroker cancelled his Swiss ski trip (Dec 1938), went to Prague, organised foster families, papers and trains; 669 children reached Britain in 1939; kept quiet ~50 years until wife Grete found the scrapbook in the attic (1988); That's Life! host asked who owed their life to him and the audience around him stood up (vidIQ outlier pick)
+2026-12-21 | BEARD TAX: Why Russians Paid to Keep Their Beards 🧔 #shorts | Peter the Great's beard tax: back from the Grand Embassy in 1698 he shaved his boyars' beards at a reception; tax to keep a beard (rich merchants 100 roubles/yr, peasants a kopek per city entry), copper beard token stamped 'money taken', police could forcibly shave non-payers; repealed 1772 (vidIQ outlier pick)
+
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
 - Victor Lustig sells the Eiffel Tower, 1925 (2B3Umh9ryo0)
