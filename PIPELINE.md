@@ -28,6 +28,7 @@ Output: 1080x1920, 30 fps, **max 30 s** (user requirement, target 25-29.5 s). Mu
    Rules learned so far: characters never stand inside furniture (keep cards >0.5 m from tables/walls; seated people beside the table at y 0.42);
    hats sit low on the head; every shot has camera motion and characters sway/walk/gesture; when someone gets into a car he really climbs in (door opens);
    diegetic text must read correctly; avoid real logos and real banknote designs.
+   More examples (2026-12-22): popsicle = 1905 weatherboard house with porch deck, low rail, round porch table with fizzy soda glass + stirring stick that frosts over, door that really opens, night moon + thermometer fx, kid -> adult aging puff, kids cheering, 1925 living room with empty-pockets + moth, top-hat businessman with popsicle crate, SOLD stamp, coin flip; strawboats = ancient Chinese river with wooden boats and straw-man cards that collect arrows, pavilion with round moon window, Zhuge Liang in white robe with feather fan, rival in red, Cao Cao in purple with guards, archers firing arrow volleys, fog bands, drummer with BOOM! pops, sign cards (100,000 / 10 DAYS / 3 DAYS / 20 BOATS), speech bubble.
 6. **Look check.** `node render.mjs stills/a "<mid frame of every shot>"` then `python3 sheet.py stills/a stills/sheet.jpg 6`, look at it, fix framing
    (vertical frame is narrow: keep the subject within ~13 deg of the view axis).
 7. **Sound.** Rewrite the cue table in `audio.py` for the story (music stops at the twist, button on the last word), `python3 audio.py <duration>`,

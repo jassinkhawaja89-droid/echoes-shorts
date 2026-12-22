@@ -77,6 +77,9 @@
 2026-12-21 | Why he didn't tell anyone about the 669 children #history #mystery #story | Nicholas Winton: London stockbroker cancelled his Swiss ski trip (Dec 1938), went to Prague, organised foster families, papers and trains; 669 children reached Britain in 1939; kept quiet ~50 years until wife Grete found the scrapbook in the attic (1988); That's Life! host asked who owed their life to him and the audience around him stood up (vidIQ outlier pick)
 2026-12-21 | BEARD TAX: Why Russians Paid to Keep Their Beards 🧔 #shorts | Peter the Great's beard tax: back from the Grand Embassy in 1698 he shaved his boyars' beards at a reception; tax to keep a beard (rich merchants 100 roubles/yr, peasants a kopek per city entry), copper beard token stamped 'money taken', police could forcibly shave non-payers; repealed 1772 (vidIQ outlier pick)
 
+2026-12-22 | Why this kid's mistake is in your freezer right now #funfacts #history #shorts | Frank Epperson invented the Popsicle at 11: soda powder + water with a stirring stick left on the porch overnight (1905, Bay Area/Oakland), froze, called it the Epsicle; 1923 Neptune Beach, patent 1924, kids renamed it Popsicle, sold the rights broke to Joe Lowe Co. 1925 (vidIQ outlier pick)
+2026-12-22 | How he got 100,000 arrows in 3 days #legend #history #shorts | Legend (Romance of the Three Kingdoms ch. 46, set 208 AD): Zhuge Liang given ten days for 100,000 arrows, asked for three, 20 boats with straw men sailed into fog at Cao Cao's camp with drums, archers fired blind, 'thanks for the arrows' (vidIQ outlier pick)
+
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
 - Victor Lustig sells the Eiffel Tower, 1925 (2B3Umh9ryo0)
