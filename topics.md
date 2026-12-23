@@ -80,6 +80,9 @@
 2026-12-22 | Why this kid's mistake is in your freezer right now #funfacts #history #shorts | Frank Epperson invented the Popsicle at 11: soda powder + water with a stirring stick left on the porch overnight (1905, Bay Area/Oakland), froze, called it the Epsicle; 1923 Neptune Beach, patent 1924, kids renamed it Popsicle, sold the rights broke to Joe Lowe Co. 1925 (vidIQ outlier pick)
 2026-12-22 | How he got 100,000 arrows in 3 days #legend #history #shorts | Legend (Romance of the Three Kingdoms ch. 46, set 208 AD): Zhuge Liang given ten days for 100,000 arrows, asked for three, 20 boats with straw men sailed into fog at Cao Cao's camp with drums, archers fired blind, 'thanks for the arrows' (vidIQ outlier pick)
 
+2026-12-23 | They held his funeral, but he came back #warhistory #shorts #crazy | Sasaki Yuji, Japanese Army Banda unit pilot, Philippines Nov-Dec 1944: ordered to ram an American ship, commander Iwamoto said drop the bomb and come back; army announced his heroic death (reported up to the Emperor), officers told him to die next time; 9 sorties, 9 returns; village held his funeral; survived the war (vidIQ outlier pick)
+2026-12-23 | They threw this statue into the sea for murder #history #ancientgreece #shorts | Theagenes of Thasos (Pausanias 6.11): boxer with 1,400 crowns, bronze statue; a rival flogged it every night until it fell on him; his sons prosecuted the statue for murder, it was thrown into the sea; crops failed, Delphi: you forgot your great Theagenes; fishermen netted it, set back up and worshipped as a god (vidIQ outlier pick)
+
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
 - Victor Lustig sells the Eiffel Tower, 1925 (2B3Umh9ryo0)
