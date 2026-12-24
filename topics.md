@@ -83,6 +83,9 @@
 2026-12-23 | They held his funeral, but he came back #warhistory #shorts #crazy | Sasaki Yuji, Japanese Army Banda unit pilot, Philippines Nov-Dec 1944: ordered to ram an American ship, commander Iwamoto said drop the bomb and come back; army announced his heroic death (reported up to the Emperor), officers told him to die next time; 9 sorties, 9 returns; village held his funeral; survived the war (vidIQ outlier pick)
 2026-12-23 | They threw this statue into the sea for murder #history #ancientgreece #shorts | Theagenes of Thasos (Pausanias 6.11): boxer with 1,400 crowns, bronze statue; a rival flogged it every night until it fell on him; his sons prosecuted the statue for murder, it was thrown into the sea; crops failed, Delphi: you forgot your great Theagenes; fishermen netted it, set back up and worshipped as a god (vidIQ outlier pick)
 
+2026-12-24 | What happens when a chicken loses its head? #science #curiosity | Mike the Headless Chicken, Fruita, Colorado, Sept 1945: Lloyd Olsen's axe missed the brain stem, fed milk/water by eyedropper, sideshow at 25 cents, Time/Life photos, lived 18 months (died March 1947 in a Phoenix motel), Mike the Headless Chicken Day every June (vidIQ outlier pick, 299x)
+2026-12-24 | When wearing pants in Paris was illegal #history #interesting #shorts | Paris police ordinance 1800: women needed police permission to dress like men (trousers); 1892 exception for cycling, 1909 for horse riding; unenforced for a century, formally declared void Jan/Feb 2013 by minister Najat Vallaud-Belkacem (vidIQ outlier pick)
+
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
 - Victor Lustig sells the Eiffel Tower, 1925 (2B3Umh9ryo0)
