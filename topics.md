@@ -86,6 +86,9 @@
 2026-12-24 | What happens when a chicken loses its head? #science #curiosity | Mike the Headless Chicken, Fruita, Colorado, Sept 1945: Lloyd Olsen's axe missed the brain stem, fed milk/water by eyedropper, sideshow at 25 cents, Time/Life photos, lived 18 months (died March 1947 in a Phoenix motel), Mike the Headless Chicken Day every June (vidIQ outlier pick, 299x)
 2026-12-24 | When wearing pants in Paris was illegal #history #interesting #shorts | Paris police ordinance 1800: women needed police permission to dress like men (trousers); 1892 exception for cycling, 1909 for horse riding; unenforced for a century, formally declared void Jan/Feb 2013 by minister Najat Vallaud-Belkacem (vidIQ outlier pick)
 
+2026-12-25 | FAKE GIANT: How to Trick the World With a Stone Man 🗿 #shorts | Cardiff Giant: tobacconist George Hull lost an argument with a Methodist revivalist about giants (Genesis 6:4), had a 10-ft gypsum man carved (Fort Dodge gypsum, Chicago), buried it on cousin William Newell's farm in Cardiff NY (Nov 1868), well diggers found it 16 Oct 1869, 50 cents a look, sold to Hannum syndicate; Barnum offered $50,000, was refused, made a plaster copy that also drew paying crowds (vidIQ outlier pick)
+2026-12-25 | What he found in the dirt will shock you #treasure #mystery #shorts | Hoxne Hoard, Suffolk, 16 Nov 1992: tenant farmer Peter Whatling lost a hammer, friend Eric Lawes searched with a metal detector, found 14,865 Roman coins + ~200 silver/gold items (spoons, jewellery) in an oak chest, buried after AD 407/408; Suffolk archaeologists excavated it the next day; valued £1.75 million (paid to Lawes, shared with Whatling); the hammer was found too and given to the British Museum (vidIQ outlier pick)
+
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
 - Victor Lustig sells the Eiffel Tower, 1925 (2B3Umh9ryo0)
