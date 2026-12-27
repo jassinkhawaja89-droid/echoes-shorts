@@ -92,6 +92,9 @@
 2026-12-26 | The insane story of the mother of 69 #history #facts #crazy | Mrs. Vassilyev (first wife of peasant Feodor Vassilyev, Shuya): reportedly 27 births 1725-1765 = 16 pairs of twins, 7 sets of triplets, 4 sets of quadruplets, 69 children; Nikolsk monastery recorded the births, list reached Moscow 27 Feb 1782, husband to be presented at court; first name never recorded ('Valentina' unattested); Guinness: take with a pinch of salt (vidIQ outlier pick)
 2026-12-26 | The flight that wasn't supposed to happen #history #planes #scary | YF-16 unscheduled first flight, Edwards AFB 20 Jan 1974: Phil Oestricher's high-speed taxi test, roll oscillations, right stabilator/left wingtip missile fin hit the runway, took off to avoid a crash, flew ~6 min, landed; official first flight 2 Feb 1974 (vidIQ outlier pick)
 
+2026-12-27 | He knew the right answer, so they detained him #history #ww2 #military | Operation Greif, Battle of the Bulge Dec 1944: German commandos in US uniforms in captured jeeps behind US lines; GIs quizzed drivers (baseball, football, movie stars); Gen. Omar Bradley answered Springfield as capital of Illinois, the guard held out for Chicago (Bradley, A Soldier's Story) (vidIQ outlier pick, 80x)
+2026-12-27 | What happens when an army eats poisonous honey #history #crazy #facts | Mad honey, Xenophon Anabasis 4.8.20-21, 401 BC: the Ten Thousand found many bees in Colchian villages near Trapezus/Black Sea, ate the honey, acted drunk / mad, nobody could stand, lay as if after a defeat; next day about the same hour came to their senses, no one died, up on day 3-4 (vidIQ outlier pick, 15x)
+
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
 - Victor Lustig sells the Eiffel Tower, 1925 (2B3Umh9ryo0)
