@@ -95,10 +95,13 @@
 2026-12-27 | He knew the right answer, so they detained him #history #ww2 #military | Operation Greif, Battle of the Bulge Dec 1944: German commandos in US uniforms in captured jeeps behind US lines; GIs quizzed drivers (baseball, football, movie stars); Gen. Omar Bradley answered Springfield as capital of Illinois, the guard held out for Chicago (Bradley, A Soldier's Story) (vidIQ outlier pick, 80x)
 2026-12-27 | What happens when an army eats poisonous honey #history #crazy #facts | Mad honey, Xenophon Anabasis 4.8.20-21, 401 BC: the Ten Thousand found many bees in Colchian villages near Trapezus/Black Sea, ate the honey, acted drunk / mad, nobody could stand, lay as if after a defeat; next day about the same hour came to their senses, no one died, up on day 3-4 (vidIQ outlier pick, 15x)
 
+2026-12-28 | How the worst business advice ever made him rich #storytime #money #history | Lord Timothy Dexter, Newburyport, Mass. (1790s): rich from Continental currency; rivals' joke advice: warming pans to the West Indies (sold as molasses ladles), coal to Newcastle (miners' strike); book 'A Pickle for the Knowing Ones' (1802) without punctuation, 2nd edition added a page of punctuation marks 'peper and solt it as they plese' (vidIQ outlier pick 38x + backlog #7)
+2026-12-28 | When the King turned on his own wife #history #henryviii #shorts | Catherine Parr 1546 (John Foxe): debated religion with Henry VIII, Gardiner/Wriothesley drew up articles to arrest her, a dropped copy reached her, she said she argued only to take his mind off his sore leg ('perfect friends again'), next day Wriothesley came with 40 guards to the privy garden, Henry called him knave, beast and fool (vidIQ outlier pick 19x)
+
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
 - Victor Lustig sells the Eiffel Tower, 1925 (2B3Umh9ryo0)
 - Alves Reis / Portuguese banknote crisis, 1925 (Vx-w8N7Vx4c)
 
 ## Backlog (new ideas, use top to bottom, move to "used" when done)
-7. Lord Timothy Dexter: sold warming pans to the tropical West Indies and still made a fortune.
+~~7. Lord Timothy Dexter: sold warming pans to the tropical West Indies and still made a fortune.~~ (used 2026-12-28)
