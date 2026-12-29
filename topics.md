@@ -98,6 +98,9 @@
 2026-12-28 | How the worst business advice ever made him rich #storytime #money #history | Lord Timothy Dexter, Newburyport, Mass. (1790s): rich from Continental currency; rivals' joke advice: warming pans to the West Indies (sold as molasses ladles), coal to Newcastle (miners' strike); book 'A Pickle for the Knowing Ones' (1802) without punctuation, 2nd edition added a page of punctuation marks 'peper and solt it as they plese' (vidIQ outlier pick 38x + backlog #7)
 2026-12-28 | When the King turned on his own wife #history #henryviii #shorts | Catherine Parr 1546 (John Foxe): debated religion with Henry VIII, Gardiner/Wriothesley drew up articles to arrest her, a dropped copy reached her, she said she argued only to take his mind off his sore leg ('perfect friends again'), next day Wriothesley came with 40 guards to the privy garden, Henry called him knave, beast and fool (vidIQ outlier pick 19x)
 
+2026-12-29 | They finally opened the purse lost in 1957 #story #family #emotional | Patti Rumfola's purse, Hoover High (now North Canton Middle School), Ohio: lost 1957, custodian Chas Pyle found it behind lockers in May 2019 (lipstick, comb, photos incl. a dog, library/YMCA/Junior Red Cross cards, 26 cents); Patti died 2013, her five children opened it together and each kept a wheat penny (vidIQ outlier pick, 80x)
+2026-12-29 | The bird that saved thousands of lives #history #facts #survival | Pit canaries in British coal mines: Haldane proposed sentinel animals after Tylorstown 1896, carbon monoxide has no smell or colour, bird falls off its perch first, Siebe Gorman resuscitator cage with oxygen bottle revived it, retired in 1986 for electronic detectors (vidIQ trending pick, 1.6M views/45k vph)
+
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
 - Victor Lustig sells the Eiffel Tower, 1925 (2B3Umh9ryo0)
