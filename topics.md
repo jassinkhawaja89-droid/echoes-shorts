@@ -101,6 +101,9 @@
 2026-12-29 | They finally opened the purse lost in 1957 #story #family #emotional | Patti Rumfola's purse, Hoover High (now North Canton Middle School), Ohio: lost 1957, custodian Chas Pyle found it behind lockers in May 2019 (lipstick, comb, photos incl. a dog, library/YMCA/Junior Red Cross cards, 26 cents); Patti died 2013, her five children opened it together and each kept a wheat penny (vidIQ outlier pick, 80x)
 2026-12-29 | The bird that saved thousands of lives #history #facts #survival | Pit canaries in British coal mines: Haldane proposed sentinel animals after Tylorstown 1896, carbon monoxide has no smell or colour, bird falls off its perch first, Siebe Gorman resuscitator cage with oxygen bottle revived it, retired in 1986 for electronic detectors (vidIQ trending pick, 1.6M views/45k vph)
 
+2026-12-30 | GINGER TRICK: How Dealers Made Old Horses Look Young 🐴 #shorts | 'Feaguing'/gingering: 18th-century English horse dealers put raw ginger under a tired horse's tail before a sale so it carried its tail high and pranced; wore off later; Grose's Dictionary of the Vulgar Tongue (1796/1811): a dealer's servant who showed a horse without feaguing it paid a forfeit (vidIQ outlier pick, 959x)
+2026-12-30 | Why you should never pay for rat tails #history #unexpected #shorts | Great Hanoi Rat Massacre 1902: rats thrived in new French sewers, plague fears, 1 cent per rat tail, 20,112 tails on 21 June 1902, tailless rats seen (tails cut, rats released to breed), rat farms found on the outskirts, bounty scrapped (vidIQ outlier pick, 14x)
+
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
 - Victor Lustig sells the Eiffel Tower, 1925 (2B3Umh9ryo0)
