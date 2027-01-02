@@ -112,6 +112,9 @@
 2027-01-01 | ROMAN EMPEROR: Why He Wouldn't Let His Wife Go 👑 #shorts | Marcus Aurelius refuses to divorce Faustina (gossip: a gladiator): 'If we send our wife away, we must also return her dowry' - the dowry was the empire, inherited from her father Antoninus Pius (Historia Augusta, Marcus 19.8-9) (vidIQ outlier pick, 379x)
 2027-01-01 | He tried to impress Cleopatra but failed miserably #history #cleopatra #fail | Plutarch, Antony 29 (Alexandria, c. 41-40 BC): Antony's divers secretly hung fish on his hook, Cleopatra noticed, next day her diver fixed a salted fish from Pontus on it; 'leave the fishing-rod to us, general; your game is cities, provinces and kingdoms' (vidIQ outlier pick, 15x)
 
+2027-01-02 | He tried to dry his painting with a fire… it didn't go well #history #art #fail | Leonardo's Battle of Anghiari, Salone dei Cinquecento, Palazzo Vecchio, Florence (commission 1504, Soderini): Michelangelo got the opposite wall (Battle of Cascina); Leonardo tried oil colours on the wall, hung charcoal braziers to dry it, the upper part didn't dry and dripped (Vasari 1550 / Giovio); abandoned; Vasari's frescoes 1563-65 now occupy the wall (vidIQ outlier pick, 62x)
+2027-01-02 | Why this knight had his head on an anvil #shorts #history | William Marshal tournament (History of William Marshal): helmet bashed so tight he went to a blacksmith and was found with his head on the anvil while the smith hammered it off; the prize, a huge pike, passed from the Duke of Burgundy via the Count of Flanders and others to Marshal as the day's best knight (vidIQ outlier pick, 15x)
+
 ## Already on the channel (uploaded by Jassin, do not repeat)
 - The Great Emu War, 1932 (i-mIX_MFNno)
 - Victor Lustig sells the Eiffel Tower, 1925 (2B3Umh9ryo0)
